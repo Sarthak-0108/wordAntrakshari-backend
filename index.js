@@ -13,7 +13,7 @@ const server = http.createServer(app);
 // Initialize Socket.io with CORS permissions for your React app
 const io = new Server(server, {
   cors: {
-    origin: "https://word-antrakshari-frontend.vercel.app/", // Change to 3000 if using Create-React-App
+    origin: "https://word-antrakshari-frontend.vercel.app", // Change to 3000 if using Create-React-App
     methods: ["GET", "POST"],
   },
 });
